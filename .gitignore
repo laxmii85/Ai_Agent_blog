@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Database / Secrets
+.env
+*.db
+*.sqlite
+
+# IDEs
+.vscode/
+.idea/
+
+# Caches and local databases
+.pytest_cache/
+qdrant_data/
+test_admin_qdrant/
+test_dbg_qdrant/
