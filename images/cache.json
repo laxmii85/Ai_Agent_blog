@@ -1,0 +1,26 @@
+{
+  "rbi_monetary_policy": {
+    "result": {
+      "url": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDI4NjA4fDB8MXxzZWFyY2h8MXx8Y2VudHJhbCUyMGJhbmslMjBidWlsZGluZyUyMGFyY2hpdGVjdHVyZXxlbnwwfDB8fHwxNzg2NzAwODU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "grey concrete building",
+      "credit": "Photo by Etienne Martin on Unsplash"
+    },
+    "timestamp": 1786700858.7122045
+  },
+  "earnings": {
+    "result": {
+      "url": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDI4NjA4fDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjBmaW5hbmNlJTIwZ3Jvd3RoJTIwY2hhcnR8ZW58MHwwfHx8MTc4NjcwMDkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "stock market chart displayed on laptop screen",
+      "credit": "Photo by Markus Winkler on Unsplash"
+    },
+    "timestamp": 1786700906.6271589
+  },
+  "sector_it": {
+    "result": {
+      "url": "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDI4NjA4fDB8MXxzZWFyY2h8MXx8dGVjaG5vbG9neSUyMG9mZmljZSUyMGluZGlhJTIwc29mdHdhcmV8ZW58MHwwfHx8MTc4NjcwMDkxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "men and women having a meeting",
+      "credit": "Photo by Smartworks Coworking on Unsplash"
+    },
+    "timestamp": 1786700920.240608
+  }
+}

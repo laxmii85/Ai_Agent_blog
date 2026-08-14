@@ -1,0 +1,33 @@
+# Virtual environments
+venv/
+.venv/
+Env/
+ENV/
+
+# Local credentials and variables
+.env
+.env.*
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Databases and local vector store path
+news.db
+qdrant_db/
+test_db/
+
+# Local draft outputs (review queue and charts)
+pending/
+outputs/charts/*.png
+outputs/*.md
+
+# User configurations / OS specific files
+.idea/
+.vscode/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
